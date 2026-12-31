@@ -1,0 +1,9 @@
+apiVersion: infra.trap.jp/v1alpha1
+kind: InternalApp
+metadata:
+  labels:
+    app.kubernetes.io/name: trap-platform
+    app.kubernetes.io/managed-by: kustomize
+  name: internalapp-sample
+spec:
+  # TODO(user): Add fields here
